@@ -78,7 +78,7 @@ h2.sec{font-size:1.2rem;margin:30px 0 12px}
 .back{display:inline-block;margin-bottom:18px;background:none;border:0;color:var(--muted);font:600 .85rem inherit;font-family:inherit;cursor:pointer}
 footer{border-top:1px solid var(--border);background:var(--surface);padding:30px 24px;text-align:center;color:var(--muted);font-size:.85rem}
 footer a{color:var(--green);font-weight:600;text-decoration:none;margin:0 8px}
-.c-sch{--c:#00b33c}.c-cge{--c:#d97706}.c-cfa{--c:#64748b}.c-edf{--c:#0a66c2}
+.c-sch{--c:#00b33c}.c-cge{--c:#d97706}.c-cfa{--c:#64748b}.c-edf{--c:#0a66c2}.c-iv{--c:#00b33c}
 .card[class*="c-"]{border-left:4px solid var(--c)}
 .legend{display:flex;gap:20px;flex-wrap:wrap;font-size:.85rem;color:var(--muted);margin:-12px 0 18px}
 .key{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px;background:var(--c)}
@@ -111,6 +111,10 @@ footer a{color:var(--green);font-weight:600;text-decoration:none;margin:0 8px}
 .letter .l-subj{margin:16px 0;font-weight:700;padding:10px 14px;background:var(--green-bg);border-radius:8px;font-size:.92rem}
 .letter p.l-p{color:var(--text);font-size:.94rem;margin-bottom:12px;max-width:72ch}
 .letter .l-sign{margin-top:18px;font-weight:700}
+.learnt{list-style:none;margin:6px 0 0 0!important;display:flex;flex-direction:column;gap:8px}
+.learnt li{position:relative;padding-left:22px}
+.learnt li::before{content:"";position:absolute;left:0;top:.5em;width:10px;height:10px;border-radius:50%;background:var(--green-l)}
+.learnt b{color:var(--text)}
 @media(max-width:780px){.exp{grid-template-columns:1fr}.match{grid-template-columns:1fr;gap:2px}.match dd{margin-bottom:8px}.letter{padding:22px 20px}}
 @media(max-width:780px){.tabs{display:none}.menu{display:block}.hero-top{flex-direction:column-reverse;align-items:flex-start}.grid{grid-template-columns:1fr}h1{font-size:2.1rem}.hero{padding:24px}.star{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:no-preference){.panel.on{animation:in .25s ease-out}@keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}}
@@ -312,31 +316,24 @@ footer a{color:var(--green);font-weight:600;text-decoration:none;margin:0 8px}
   </div>
  </article>
 
- <h2 class="sec">Cover letter</h2>
- <article class="letter">
-  <p class="l-name">Gautier Bareille</p>
-  <p class="l-meta">Apprentice engineer, Toulouse INP-ENSEEIHT (3EA)<br>Toulouse &nbsp;|&nbsp; <a href="mailto:gautier.bareille@icloud.com">gautier.bareille@icloud.com</a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/gautier-bareille-073538402/" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
-  <p class="l-to">EDF Hydrostadium</p>
-  <p class="l-meta">Toulouse agency, recruitment team<br>Toulouse, November 2026</p>
-  <p class="l-subj">Subject: Apprenticeship application, electrotechnics / industrial engineering (ref. 2026-163825)</p>
-  <p class="l-p">Dear Hiring Team,</p>
-  <p class="l-p">I am applying for the three-year apprenticeship in electrotechnics at EDF Hydrostadium in Toulouse (ref. 2026-163825). As an apprentice engineer on the 3EA track (Electronics, Electrical Energy and Automation) at Toulouse INP-ENSEEIHT, I want to build real expertise in electrical power, and your work on alternators and excitation systems is exactly that.</p>
-  <p class="l-p">My path has been built around electrical power. I started with a BTS in Electrotechnics at the CFAI de Beauzelle, then spent two years as an apprentice electrician at Cegelec Défense. There I wrote the calculation note for a 400 V three-phase supply (voltage drop, thermal stress, short-circuit current, selectivity) and took part in the electrical refurbishment of two work rooms, from study to commissioning. I am used to going from a calculation to a working installation, which is what your calculation notes and small repair jobs on alternators require.</p>
-  <p class="l-p">Since September 2026, I have also been an apprentice in the high-voltage substation team at Schneider Electric. I analyse customer specifications, consult our factories and prepare technical and commercial offers. This taught me to write clear scope documents, to consult suppliers and to answer a tender, which matches your missions: drafting specifications, consulting companies, ordering and following up jobs, and responding to calls for tenders.</p>
-  <p class="l-p">Before that, my NCO training in the French Air and Space Force gave me discipline and a sense of team, and I coach an under-10 rugby team every week, which taught me to explain things simply and to stay patient. These are the relational qualities and team spirit you ask for.</p>
-  <p class="l-p">I know I would start from the basics of alternator expertise and excitation systems, and I am keen to learn from your experts, with the aim of running expertise jobs and projects on my own by the end of the three years. I am available for the next start date and would be glad to discuss my application with you.</p>
-  <p class="l-p" style="margin-top:16px">Yours sincerely,</p>
-  <p class="l-sign">Gautier Bareille</p>
-  <div class="actions" style="margin-top:20px">
-   <a class="btn cv" href="Cover_Letter_Gautier_BAREILLE_EN.pdf" target="_blank" rel="noopener">Open as PDF</a>
-   <a class="btn" href="https://www.ziprecruiter.fr/jobs/543067388-offre-d-alternance-apprenti-electrotechnique-genie-industriel-a-toulouse-f-h-2026-163825-a-edf" target="_blank" rel="noopener noreferrer">View the job ad</a>
-  </div>
- </article>
-
  <h2 class="sec">My Job Glasses interviews</h2>
- <div class="grid">
-  <article class="card"><h3>Interview 1</h3>
-   <dl class="star"><dt>Who</dt><dd>Name, job title, company</dd><dt>Why</dt><dd>Why I chose this person</dd><dt>Learnt</dt><dd>Two or three key takeaways</dd></dl></article>
+ <div class="stack">
+  <article class="card c-iv">
+   <div class="row"><h3>Interview 1: Pascal, Airbus</h3><span class="date">ENSEEIHT alumnus</span></div>
+   <p class="sub">Engineer turned programme and department manager, aerospace</p>
+   <dl class="star">
+    <dt>Who</dt><dd>Pascal, an ENSEEIHT alumnus at Airbus. PhD in dependability and embedded systems, then head of a research programme (€100M budget) and of a department of about 100 people.</dd>
+    <dt>Why</dt><dd>To see how an engineering path can lead to management in aerospace, an industry close to the 3EA track, and to learn from a fellow N7 alumnus who also worked abroad (Los Angeles).</dd>
+    <dt>His path</dt><dd>Prépa, ENSEEIHT, PhD, then national service in Los Angeles. At Airbus, English gave him a clear edge. He started with small tasks (failure statistics, Boolean logic), then audited the expert teams on the A320's future electronic controls. The blocking points he raised were implemented on the A330 and A340.</dd>
+    <dt>Learnt</dt>
+    <dd><ul class="learnt">
+     <li><b>Be rational.</b> Explain your reasoning calmly: it is understood and respected, even at the top. Curiosity, empathy, leadership and the courage to take risks and bounce back complete the picture.</li>
+     <li><b>Prepare for the job.</b> Research the company, understand the role and bring questions: they show interest to the recruiter.</li>
+     <li><b>Work as a team and compromise.</b> The strength is the group, every department has its constraints, and the goal is to create value.</li>
+    </ul></dd>
+   </dl>
+   <div class="tags"><span class="tag">Aerospace</span><span class="tag">Dependability</span><span class="tag">Leadership</span><span class="tag">International</span></div>
+  </article>
   <article class="card"><h3>Interview 2</h3>
    <dl class="star"><dt>Who</dt><dd>Name, job title, company</dd><dt>Why</dt><dd>Why I chose this person</dd><dt>Learnt</dt><dd>Two or three key takeaways</dd></dl></article>
  </div>
@@ -351,12 +348,12 @@ footer a{color:var(--green);font-weight:600;text-decoration:none;margin:0 8px}
  <h2>Mobility</h2>
  <p class="lead">Three international projects for the mobility period in S9 (9 to 12 weeks for apprentices), with the reasons for each and how they fit with Schneider Electric.</p>
  <div class="stack">
-  <article class="card"><h3><svg class="flag" viewBox="0 0 38 26" role="img" aria-label="United States flag"><rect width="38" height="26" fill="#fff"/><rect y="0" width="38" height="2" fill="#b22234"/><rect y="4" width="38" height="2" fill="#b22234"/><rect y="8" width="38" height="2" fill="#b22234"/><rect y="12" width="38" height="2" fill="#b22234"/><rect y="16" width="38" height="2" fill="#b22234"/><rect y="20" width="38" height="2" fill="#b22234"/><rect y="24" width="38" height="2" fill="#b22234"/><rect width="16" height="14" fill="#3c3b6e"/></svg>Project 1: Boston, United States</h3>
-   <dl class="star"><dt>Destination</dt><dd>Schneider Electric USA, Boston area, working on high-voltage (HTB) substations.</dd><dt>Reasons</dt><dd>The same products and the same business as my apprenticeship, on the North American market: ANSI/IEEE standards instead of IEC, and different customer and utility practices. It would also push my professional English towards the B2+ level required in S9.</dd><dt>Feasibility</dt><dd>The closest fit with my employer, since it is the same company and the same business line. To confirm with my tutor and the mobility team: the position, the dates and the visa.</dd></dl></article>
+  <article class="card"><h3><svg class="flag" viewBox="0 0 38 26" role="img" aria-label="Hungary flag"><rect width="38" height="9" fill="#ce2939"/><rect y="8.7" width="38" height="8.7" fill="#fff"/><rect y="17.3" width="38" height="8.7" fill="#477050"/></svg>Project 1: Budapest, Hungary</h3>
+   <dl class="star"><dt>Destination</dt><dd>Schneider Electric, Budapest.</dd><dt>Reasons</dt><dd>A European destination that keeps IEC standards, so I can work in an international team with a smaller technical gap and simpler logistics.</dd><dt>Feasibility</dt><dd>To confirm with my tutor: which Schneider Electric team based there could host me, and whether the mission relates to HV substations.</dd></dl></article>
   <article class="card"><h3><svg class="flag" viewBox="0 0 38 26" role="img" aria-label="Singapore flag"><rect width="38" height="13" fill="#ed2939"/><rect y="13" width="38" height="13" fill="#fff"/><circle cx="10" cy="6.5" r="4.5" fill="#fff"/><circle cx="12" cy="6.5" r="4" fill="#ed2939"/><g fill="#fff"><circle cx="15" cy="3.2" r=".9"/><circle cx="18" cy="5.5" r=".9"/><circle cx="17" cy="9" r=".9"/><circle cx="13" cy="9.6" r=".9"/><circle cx="14" cy="6.4" r=".9"/></g></svg>Project 2: Singapore</h3>
    <dl class="star"><dt>Destination</dt><dd>Schneider Electric, Singapore.</dd><dt>Reasons</dt><dd>Asia-Pacific is a fast-growing energy market with dense urban grids. I want to see how an electrical project is run in another region and another working culture.</dd><dt>Feasibility</dt><dd>To confirm with my tutor: which Schneider Electric team based there works on high-voltage or grid projects, and whether the mission matches my HTB work.</dd></dl></article>
-  <article class="card"><h3><svg class="flag" viewBox="0 0 38 26" role="img" aria-label="Hungary flag"><rect width="38" height="9" fill="#ce2939"/><rect y="8.7" width="38" height="8.7" fill="#fff"/><rect y="17.3" width="38" height="8.7" fill="#477050"/></svg>Project 3: Budapest, Hungary</h3>
-   <dl class="star"><dt>Destination</dt><dd>Schneider Electric, Budapest.</dd><dt>Reasons</dt><dd>A European destination that keeps IEC standards, so I can work in an international team with a smaller technical gap and simpler logistics.</dd><dt>Feasibility</dt><dd>To confirm with my tutor: which Schneider Electric team based there could host me, and whether the mission relates to HV substations.</dd></dl></article>
+  <article class="card"><h3><svg class="flag" viewBox="0 0 38 26" role="img" aria-label="Japan flag"><rect width="38" height="26" fill="#fff"/><circle cx="19" cy="13" r="7" fill="#bc002d"/></svg>Project 3: Japan</h3>
+   <dl class="star"><dt>Destination</dt><dd>Schneider Electric Japan.</dd><dt>Reasons</dt><dd>A destination very different from France in language, culture and way of working. I want to learn how an electrical business is run in a demanding, highly technical market, and to push my professional English towards the B2+ level required in S9.</dd><dt>Feasibility</dt><dd>To confirm with my tutor and the mobility team: which Schneider Electric Japan team could host me, whether the mission relates to HV substations, and the dates and visa.</dd></dl></article>
  </div>
 </section>
 
