@@ -17,6 +17,7 @@ content="E-portfolio of Gautier Bareille, apprentice engineer at Toulouse INP-EN
 
 <script>
 (function(){
+
     let theme;
 
     try{
@@ -30,10 +31,13 @@ content="E-portfolio of Gautier Bareille, apprentice engineer at Toulouse INP-EN
     }
 
     document.documentElement.dataset.theme=theme;
+
 })();
 </script>
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
+<link
+rel="preconnect"
+href="https://fonts.googleapis.com">
 
 <link
 rel="preconnect"
@@ -82,6 +86,7 @@ DESIGN TOKENS
     --radius-small:13px;
 
 }
+
 
 :root[data-theme="dark"]{
 
@@ -445,8 +450,7 @@ main{
 
     margin:auto;
 
-    padding:
-        46px 24px 84px;
+    padding:46px 24px 84px;
 
     flex:1;
 }
@@ -464,6 +468,7 @@ main{
     margin-bottom:28px;
 
     display:grid;
+
     grid-template-columns:
         minmax(0,1fr)
         minmax(230px,.48fr);
@@ -761,8 +766,7 @@ BENTO GRID
 
 .tile ul{
 
-    margin:
-        9px 0 0 19px;
+    margin:9px 0 0 19px;
 }
 
 .tags{
@@ -777,8 +781,7 @@ BENTO GRID
 
 .tag{
 
-    padding:
-        4px 9px;
+    padding:4px 9px;
 
     border:1px solid var(--border);
     border-radius:8px;
@@ -855,17 +858,21 @@ KINETIC TYPOGRAPHY
 
     from{
         opacity:0;
+
         transform:
             translateY(105%)
             skewY(5deg);
+
         letter-spacing:-.13em;
     }
 
     to{
         opacity:1;
+
         transform:
             translateY(0)
             skewY(0);
+
         letter-spacing:-.085em;
     }
 
@@ -946,6 +953,7 @@ ENTRANCE ANIMATIONS
 
     from{
         opacity:0;
+
         transform:
             translateY(18px)
             scale(.985);
@@ -953,6 +961,7 @@ ENTRANCE ANIMATIONS
 
     to{
         opacity:1;
+
         transform:
             translateY(0)
             scale(1);
@@ -973,8 +982,7 @@ HOME
     flex-direction:column;
     justify-content:space-between;
 
-    padding:
-        33px 34px;
+    padding:33px 34px;
 }
 
 .home-main::after{
@@ -1181,8 +1189,7 @@ BUTTONS
 
     min-height:41px;
 
-    padding:
-        9px 15px;
+    padding:9px 15px;
 
     border:1px solid var(--border);
     border-radius:11px;
@@ -1258,8 +1265,7 @@ STRUCTURED CONTENT
     grid-template-columns:
         95px 1fr;
 
-    gap:
-        8px 14px;
+    gap:8px 14px;
 
     margin-top:12px;
 
@@ -1289,8 +1295,7 @@ STRUCTURED CONTENT
         minmax(150px,.75fr)
         minmax(0,1.55fr);
 
-    gap:
-        10px 18px;
+    gap:10px 18px;
 
     margin-top:13px;
 
@@ -1453,13 +1458,14 @@ PASSIONS
     stroke:var(--green);
     stroke-width:1.9;
     fill:none;
+
     stroke-linecap:round;
     stroke-linejoin:round;
 }
 
 
 /* ======================================================
-VIDEO PITCH
+VIDEO
 ====================================================== */
 
 .pitch-video-tile{
@@ -1510,8 +1516,7 @@ VIDEO PITCH
 
     flex-shrink:0;
 
-    padding:
-        7px 11px;
+    padding:7px 11px;
 
     border:
         1px solid rgba(255,255,255,.16);
@@ -1577,8 +1582,7 @@ LEGAL NOTICE
 
 footer{
 
-    border-top:
-        1px solid var(--border);
+    border-top:1px solid var(--border);
 
     background:var(--surface);
 }
@@ -1589,8 +1593,7 @@ footer{
 
     margin:auto;
 
-    padding:
-        30px 24px;
+    padding:30px 24px;
 
     color:var(--muted);
 
@@ -1664,8 +1667,7 @@ footer{
 
 .legal-content h3{
 
-    margin:
-        15px 0 4px;
+    margin:15px 0 4px;
 
     color:var(--text);
 
@@ -1738,13 +1740,11 @@ RESPONSIVE
 @media(max-width:680px){
 
     main{
-        padding:
-            30px 15px 66px;
+        padding:30px 15px 66px;
     }
 
     .nav{
-        padding:
-            10px 15px;
+        padding:10px 15px;
     }
 
     .brand > span:last-child{
@@ -2014,6 +2014,7 @@ WELCOME
 id="welcome"
 class="panel on">
 
+
 <div class="bento">
 
 
@@ -2084,6 +2085,7 @@ high-voltage engineering.
 </blockquote>
 
 </div>
+
 
 <p>
 
@@ -2235,6 +2237,7 @@ Non-commissioned officer training · 2023–2024
 
 </div>
 
+
 <div class="timeline-item">
 
 <strong>
@@ -2246,6 +2249,7 @@ Apprentice electrician · 2024–2026
 </span>
 
 </div>
+
 
 <div class="timeline-item">
 
@@ -2319,6 +2323,7 @@ Schneider Electric · 2026–2029
 HV substation offers
 </h3>
 
+
 <dl class="star">
 
 <dt>
@@ -2332,6 +2337,7 @@ high-voltage substation offers.
 
 </dd>
 
+
 <dt>
 Task
 </dt>
@@ -2342,6 +2348,7 @@ Evaluate customer requirements and contribute to technical
 and economic proposals.
 
 </dd>
+
 
 <dt>
 Action
@@ -2355,6 +2362,7 @@ project follow-up.
 
 </dd>
 
+
 <dt>
 Result
 </dt>
@@ -2367,6 +2375,7 @@ of what may be shared publicly.
 </dd>
 
 </dl>
+
 
 <div class="tags">
 
@@ -2394,6 +2403,7 @@ Cegelec Défense · 2024–2026
 400 V three-phase power supply
 </h3>
 
+
 <dl class="star">
 
 <dt>
@@ -2407,6 +2417,7 @@ on a critical electrical installation.
 
 </dd>
 
+
 <dt>
 Task
 </dt>
@@ -2416,6 +2427,7 @@ Task
 Design a safe, selective and compliant installation.
 
 </dd>
+
 
 <dt>
 Action
@@ -2428,6 +2440,7 @@ selectivity study and electrical diagrams.
 
 </dd>
 
+
 <dt>
 Result
 </dt>
@@ -2439,6 +2452,7 @@ A complete design file ready for implementation.
 </dd>
 
 </dl>
+
 
 <div class="tags">
 
@@ -2590,6 +2604,7 @@ Professional experience
 A progressive electrical engineering path
 </h3>
 
+
 <div class="timeline-mini">
 
 <div class="timeline-item">
@@ -2604,6 +2619,7 @@ Schneider Electric · Since September 2026
 
 </div>
 
+
 <div class="timeline-item">
 
 <strong>
@@ -2616,6 +2632,7 @@ Cegelec Défense · 2024–2026
 
 </div>
 
+
 <div class="timeline-item">
 
 <strong>
@@ -2627,6 +2644,7 @@ Toulouse Carrelages · January–August 2024
 </span>
 
 </div>
+
 
 <div class="timeline-item">
 
@@ -2690,6 +2708,7 @@ and protection studies to testing and energisation.
 
 </p>
 
+
 <ul>
 
 <li>
@@ -2742,7 +2761,15 @@ class="btn"
 href="Cover_Letter_Gautier_BAREILLE_SPIE_EN.pdf"
 target="_blank"
 rel="noopener">
-Cover letter
+Cover letter · English
+</a>
+
+<a
+class="btn"
+href="Cover_Letter_Gautier_BAREILLE_SPIE_FR.pdf"
+target="_blank"
+rel="noopener">
+Cover letter · French
 </a>
 
 </div>
@@ -2760,6 +2787,7 @@ Skills matching
 How my profile matches the position
 </h3>
 
+
 <dl class="match">
 
 <dt>
@@ -2773,6 +2801,7 @@ after a BTS Électrotechnique.
 
 </dd>
 
+
 <dt>
 Calculation notes and selectivity
 </dt>
@@ -2784,6 +2813,7 @@ thermal stress, prospective short-circuit current and selectivity.
 
 </dd>
 
+
 <dt>
 Electrical diagrams
 </dt>
@@ -2793,6 +2823,7 @@ Electrical diagrams
 Single-line and multi-line diagrams produced in electrical CAD.
 
 </dd>
+
 
 <dt>
 MV and HV specifications
@@ -2805,6 +2836,7 @@ and factory consultations at Schneider Electric.
 
 </dd>
 
+
 <dt>
 Commissioning and diagnosis
 </dt>
@@ -2815,6 +2847,7 @@ Site measurements, electrical modifications, commissioning support
 and practical fault finding.
 
 </dd>
+
 
 <dt>
 Development objective
@@ -2849,6 +2882,7 @@ and department-management responsibilities.
 
 </p>
 
+
 <div class="timeline-mini">
 
 <div class="timeline-item">
@@ -2863,6 +2897,7 @@ Explain decisions calmly and clearly.
 
 </div>
 
+
 <div class="timeline-item">
 
 <strong>
@@ -2874,6 +2909,7 @@ Understand the company and bring relevant questions.
 </span>
 
 </div>
+
 
 <div class="timeline-item">
 
@@ -2888,6 +2924,7 @@ Recognise other departments' constraints.
 </div>
 
 </div>
+
 
 <div class="quick-links">
 
@@ -2921,6 +2958,7 @@ electrical infrastructure.
 
 </p>
 
+
 <div class="timeline-mini">
 
 <div class="timeline-item">
@@ -2935,6 +2973,7 @@ The foundations of every technical project.
 
 </div>
 
+
 <div class="timeline-item">
 
 <strong>
@@ -2946,6 +2985,7 @@ Technical performance relies on cooperation.
 </span>
 
 </div>
+
 
 <div class="timeline-item">
 
@@ -2960,6 +3000,7 @@ An atypical path can lead to technical responsibility.
 </div>
 
 </div>
+
 
 <div class="quick-links">
 
@@ -2996,7 +3037,7 @@ My English elevator pitch
 </h3>
 
 <p>
-Present · Past · Experience · Future
+Present · Past · Mobility · Future · Unique value
 </p>
 
 </div>
@@ -3016,7 +3057,7 @@ preload="metadata"
 playsinline>
 
 <source
-src="Pitch_Gautier_N7.mp4"
+src="Pitch_GautierN7.mp4"
 type="video/mp4">
 
 Your browser does not support HTML5 video.
@@ -3070,7 +3111,7 @@ Mobility
 
 <p>
 
-Preparing my S9 international mobility within Schneider Electric,
+Preparing my international mobility within Schneider Electric,
 with three destinations currently being considered.
 
 </p>
@@ -3098,13 +3139,17 @@ the relevant Human Resources contacts within Schneider Electric.
 
 Discussions are underway to identify a host entity, destination
 and technical assignment consistent with my engineering programme
-and my experience in electrical power systems and HV substations.
+and my experience in electrical power systems and high-voltage
+substations.
 
 </p>
 
 <p style="margin-top:12px;">
 
-The final project will depend on host-team availability,
+The mobility is currently being considered for either
+<strong>summer 2027 or summer 2028</strong>.
+
+The final period and destination will depend on host-team availability,
 the proposed assignment, academic requirements and validation
 by the relevant stakeholders.
 
@@ -3115,7 +3160,7 @@ by the relevant stakeholders.
 
 <span class="status-dot"></span>
 
-HR discussions initiated · Destination and assignment under review
+HR discussions initiated · Summer 2027 or summer 2028
 
 </div>
 
@@ -3124,7 +3169,8 @@ HR discussions initiated · Destination and assignment under review
 
 <span class="tag">HR process started</span>
 <span class="tag">Schneider Electric</span>
-<span class="tag">S9 mobility</span>
+<span class="tag">Summer 2027</span>
+<span class="tag">Summer 2028</span>
 <span class="tag">In progress</span>
 
 </div>
@@ -3147,8 +3193,11 @@ Budapest
 </h3>
 
 <p>
+
 Schneider Electric · Hungary
+
 </p>
+
 
 <dl class="star">
 
@@ -3163,6 +3212,7 @@ within an IEC-based technical environment.
 
 </dd>
 
+
 <dt>
 Why
 </dt>
@@ -3173,6 +3223,19 @@ Discover another European working culture while developing
 cross-country engineering collaboration.
 
 </dd>
+
+
+<dt>
+Period
+</dt>
+
+<dd>
+
+Summer 2027 or summer 2028, depending on the available
+host assignment and academic validation.
+
+</dd>
+
 
 <dt>
 Status
@@ -3186,6 +3249,7 @@ mobility process.
 </dd>
 
 </dl>
+
 
 <div class="tags">
 
@@ -3213,8 +3277,11 @@ Singapore
 </h3>
 
 <p>
+
 Schneider Electric · Singapore
+
 </p>
+
 
 <dl class="star">
 
@@ -3229,6 +3296,7 @@ in a dense and fast-growing regional market.
 
 </dd>
 
+
 <dt>
 Why
 </dt>
@@ -3239,6 +3307,19 @@ Work in a multicultural environment and strengthen
 my professional English.
 
 </dd>
+
+
+<dt>
+Period
+</dt>
+
+<dd>
+
+Summer 2027 or summer 2028, depending on the available
+host assignment and academic validation.
+
+</dd>
+
 
 <dt>
 Status
@@ -3252,6 +3333,7 @@ mobility process.
 </dd>
 
 </dl>
+
 
 <div class="tags">
 
@@ -3279,8 +3361,11 @@ Japan
 </h3>
 
 <p>
+
 Schneider Electric · Japan
+
 </p>
+
 
 <dl class="star">
 
@@ -3295,6 +3380,7 @@ and a professional culture significantly different from France.
 
 </dd>
 
+
 <dt>
 Why
 </dt>
@@ -3305,6 +3391,19 @@ Develop adaptability, international communication
 and technical experience outside my usual environment.
 
 </dd>
+
+
+<dt>
+Period
+</dt>
+
+<dd>
+
+Summer 2027 or summer 2028, depending on the available
+host assignment and academic validation.
+
+</dd>
+
 
 <dt>
 Status
@@ -3318,6 +3417,7 @@ mobility process.
 </dd>
 
 </dl>
+
 
 <div class="tags">
 
@@ -3562,8 +3662,11 @@ Rugby coach · Under-10 team
 </h3>
 
 <p>
+
 US Canton Saint-Lys
+
 </p>
+
 
 <dl class="star">
 
@@ -3578,6 +3681,7 @@ every Saturday morning.
 
 </dd>
 
+
 <dt>
 My role
 </dt>
@@ -3588,6 +3692,7 @@ Prepare and lead sessions, supervise the group
 and guide the team during matches.
 
 </dd>
+
 
 <dt>
 Values
@@ -3600,6 +3705,7 @@ and the enjoyment of playing together.
 
 </dd>
 
+
 <dt>
 Commitment
 </dt>
@@ -3611,6 +3717,7 @@ Approximately two to three hours per week.
 </dd>
 
 </dl>
+
 
 <div class="tags">
 
@@ -3634,8 +3741,11 @@ Sup'Royer Higher Education Fair
 </h3>
 
 <p>
+
 Lycée Clémence Royer · My former high school
+
 </p>
+
 
 <dl class="star">
 
@@ -3650,6 +3760,7 @@ Toulouse INP-ENSEEIHT and its engineering programmes.
 
 </dd>
 
+
 <dt>
 Audience
 </dt>
@@ -3661,6 +3772,7 @@ and engineering pathways.
 
 </dd>
 
+
 <dt>
 My role
 </dt>
@@ -3671,6 +3783,7 @@ Explain the admissions pathway, apprenticeship programme,
 student life and the 3EA track.
 
 </dd>
+
 
 <dt>
 Contribution
@@ -3684,6 +3797,7 @@ first-hand account of engineering studies.
 </dd>
 
 </dl>
+
 
 <div class="tags">
 
@@ -3946,11 +4060,6 @@ function showPanel(id,pushState){
     if(!ids.includes(id)){
         id="welcome";
     }
-
-    /*
-    Pause the video whenever the user leaves the Career tab.
-    This prevents the pitch continuing to play in the background.
-    */
 
     const pitchVideo=
         document.querySelector(".pitch-video");
